@@ -3,6 +3,17 @@
 Two codes are in this repo. Both are plain Markdown files — your AI reads
 the file and runs the work order inside it.
 
+## Before your first run
+
+You need two things:
+
+1. An AI chat that can read files (so it can open the code files here).
+2. A local build of the open-source Firecrawl tool (AGPL-3.0, free)
+   running on your machine. The engine is **not** in this repo — the
+   codes are work orders that drive it. If your AI has no local engine,
+   it should tell you that, not quietly use a cloud service — by the
+   codes' own rules, that is a failed run.
+
 ## Your first run (about a minute)
 
 1. Open `FIRE9z.md` and copy its launch line:
@@ -30,4 +41,4 @@ the file and runs the work order inside it.
 - Every run appends a 5-line report to `run-logs/<CODE>.md` — that log is
   how the code learns. A log with no entries means the code has never run.
 
-More from the same library: LemDev.com · desk@lemdev.com
+More from the same library: [LemDev.com](https://lemdev.com) · [desk@lemdev.com](mailto:desk@lemdev.com)
