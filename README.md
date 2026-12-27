@@ -8,6 +8,9 @@ loads a complete, tested work order: what to do, in what order, with proof
 at the end. No prompt-engineering degree. Type the code, name your target,
 watch it work.
 
+**New here?** Open `START-HERE.md` — it walks your first run in about a
+minute.
+
 ## What FIRE9z does
 
 One code runs the whole local web-tool family:
@@ -31,7 +34,16 @@ out loud instead of quietly falling back to a cloud service.
 - **SCRAPE9z** (`SCRAPE9z.md`) — the single-page tool, broken out on its
   own: one page in, clean Markdown + byte count + time out.
 
+Both are free for your own use — no account, no sign-up, no key. Terms in
+`LICENSE.md`.
+
 ## Run one in 60 seconds
+
+**What you need:** an AI chat that can read files, and a local build of
+the open-source Firecrawl tool (AGPL-3.0, free) running on your machine.
+The engine is **not** in this repo — these codes are the work orders that
+drive it. No local engine, no honest run: a code that reports a cloud
+source has failed, and it says so itself.
 
 1. Clone or download this repo where your AI can read files.
 2. Open `START-HERE.md` — or open a code file, copy its launch line, paste
@@ -49,7 +61,7 @@ FIRE9z is one family from the LemDev Code Sets library. The full sets —
 COLLECT (all six tools as their own codes), SORT & EXTRACT, and
 SEARCH & WATCH — are in preparation at LemDev.com.
 
-Publisher: **LemDev** · https://lemdev.com · Contact: desk@lemdev.com
+Publisher: **LemDev** · https://lemdev.com · Contact: [desk@lemdev.com](mailto:desk@lemdev.com)
 
 ## Terms
 
